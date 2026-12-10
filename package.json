@@ -17,7 +17,7 @@
     "x402-avm-js": "^0.4.1"
   },
   "devDependencies": {
-    "@txnlab/use-wallet-react": "^5.4.2",
+    "@txnlab/use-wallet-react": "^5.4.3",
     "esbuild": "^0.28.2",
     "typescript": "^7.0.2"
   }
